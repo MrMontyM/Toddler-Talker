@@ -7,8 +7,8 @@ the over all should end up being a plug and play use once done
 
 Ideal Materials needed:
 
---  RFID Reader / RFID stickers
-     (with no need to flash anything just needing the native id off the scanned RFID, sticker, card, plate, or other alike.)
---  A Brain (in my case started with esp32-s3 super mini)
---  2 Momentary Toggles (tactical smash resistent  buttons)
---  Battery Life (18650 x2 with protector and safe charger)
+--  RFID Reader / RFID stickers;
+     (with no need to flash anything just needing the native id off the scanned RFID, sticker, card, plate, or other alike.);
+--  A Brain (in my case started with esp32-s3 super mini);
+--  2 Momentary Toggles (tactical smash resistent  buttons);
+--  Battery Life (18650 x2 with protector and safe charger);
